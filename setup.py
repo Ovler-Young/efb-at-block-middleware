@@ -1,10 +1,8 @@
 from setuptools import setup, find_packages
 
-from efb_at_block_middleware.__version__ import __version__
-
 setup(
     name='efb-at-block-middleware',
-    version=__version__,
+    version='0.0.1',
     packages=find_packages(exclude=["*.tests", "*.tests.*", "tests.*", "tests"]),
     install_requires=[
         "ehforwarderbot",
