@@ -21,7 +21,7 @@ class AtBlockMiddleware(Middleware):
 
     logger: logging.Logger = logging.getLogger("plugins.%s" % middleware_id)
 
-    def __init__(self, instance_id=None):
+    def __init__(self, instance_id=None) -> None:
         super().__init__()
 
     def process_message(self, message: Message) -> Optional[Message]:
