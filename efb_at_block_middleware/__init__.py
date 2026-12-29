@@ -3,7 +3,7 @@ import logging
 from typing import Optional
 
 from ehforwarderbot import Middleware, Message
-from ehforwarderbot.types import ModuleID
+from ehforwarderbot.types import InstanceID, ModuleID
 
 from .__version__ import __version__ as version
 
@@ -21,8 +21,8 @@ class AtBlockMiddleware(Middleware):
 
     logger: logging.Logger = logging.getLogger("plugins.%s" % middleware_id)
 
-    def __init__(self, instance_id=None) -> None:
-        super().__init__()
+    def __init__(self, instance_id: Optional[InstanceID] = None) -> None:
+        super().__init__(instance_id)
 
     def process_message(self, message: Message) -> Optional[Message]:
         if not message.substitutions:

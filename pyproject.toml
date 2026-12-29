@@ -22,4 +22,8 @@ version = { attr = "efb_at_block_middleware.__version__.__version__" }
 include = ["efb_at_block_middleware*"]
 
 [tool.pyrefly]
+preset = "strict"
 project-includes = ["efb_at_block_middleware"]
+
+[tool.pyrefly.errors]
+missing-override-decorator = false  # typing.override exists from Python 3.12

@@ -6,7 +6,7 @@
 
 ## 依赖
 
-* Python >=3.6
+* Python >=3.10
 * EFB >=2.0.0
 
 ## 安装
@@ -29,3 +29,10 @@ middlewares:
 ## 原理
 
 当 Q群管家 (2854196310) 发送含 @all 的消息时，中间件会清除消息的 `substitutions` 属性。消息文本中的 @all 仍然可见，但不再触发 Telegram 的 mention 通知。
+
+## 开发
+
+```bash
+uv sync
+uv run pyrefly check
+```
