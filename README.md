@@ -41,3 +41,10 @@ You only need to add the last line to your config file.
 ## How it works
 
 When QQ Group Manager (2854196310) sends a message with @all, the middleware removes the `substitutions` from the message, so the @all text remains visible but no longer triggers a Telegram mention notification.
+
+## Development
+
+```bash
+uv sync
+uv run pyrefly check
+```
