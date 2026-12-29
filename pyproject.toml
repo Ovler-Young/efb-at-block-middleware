@@ -22,6 +22,7 @@ version = { attr = "efb_at_block_middleware.__version__.__version__" }
 include = ["efb_at_block_middleware*"]
 
 [tool.pyrefly]
+python-version = "3.12"  # where the server is going; the code still has to run on 3.10
 preset = "strict"
 project-includes = ["efb_at_block_middleware"]
 
