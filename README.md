@@ -10,7 +10,7 @@ You need to use **AtBlockMiddleware** on top of [EFB](https://ehforwarderbot.rea
 
 ## Dependencies
 
-* Python >=3.10
+* Python >=3.12
 * EFB >=2.0.0
 
 ## Install
