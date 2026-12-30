@@ -1,6 +1,6 @@
 # coding: utf-8
 import logging
-from typing import Optional
+from typing import Optional, override
 
 from ehforwarderbot import Middleware, Message
 from ehforwarderbot.types import InstanceID, ModuleID
@@ -24,6 +24,7 @@ class AtBlockMiddleware(Middleware):
     def __init__(self, instance_id: Optional[InstanceID] = None) -> None:
         super().__init__(instance_id)
 
+    @override
     def process_message(self, message: Message) -> Optional[Message]:
         if not message.substitutions:
             return message
